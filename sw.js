@@ -3,7 +3,7 @@
 // The app page: the newest version when it arrives whole within a few seconds, the saved copy otherwise. A slow download goes on
 // in the background and is there at the next opening. Only a whole, sound page is ever saved.
 // Leaflet, icons: saved on install. Map tiles and photos: saved as you view them, up to a limit.
-const VERSION = '2996f3963924';
+const VERSION = '27798e4a2b61';
 const CORE = 'core-' + VERSION;
 const RUNTIME = 'runtime-v1';           // tiles and photos survive app updates
 const RUNTIME_MAX = 1500;               // entries; oldest are dropped first
